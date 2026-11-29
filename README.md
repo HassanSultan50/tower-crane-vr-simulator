@@ -1,4 +1,4 @@
-# Tower Crane VR Simulator
+# Physics-Driven VR Tower-Crane Operation Simulator
 
 A virtual-reality tower-crane operation simulator built in Unity. The user steps into VR, grabs the control joysticks, and operates a tower crane — slewing the jib, moving the trolley, raising and lowering the hook on a physics-driven cable, and picking up and placing loads.
 
